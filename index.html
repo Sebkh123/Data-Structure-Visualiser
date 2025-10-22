@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+   <title>Data structure visualiser </title>
+   <link rel="stylesheet" href="css.css">
+
+
+</head>
+<body>
+
+
+<div class ="menu">
+
+    <h1>Data Structure Visualiser</h1>
+
+  <button onclick="loadVisualiser('stack')"> Stack </button>
+  <button onclick="loadVisualiser('queue')"> Queue</button>
+  <button onclick="loadVisualiser('sorting')"> Sorting</button>
+  <button onclick="loadVisualiser('graph')"> Graph</button>
+  <button onclick="loadVisualiser('pathfinding')"> Path Finding</button>
+</div>
+
+
+<div class ="controls">
+    <label for = "speed-slider"> Speed:</label>
+    <input type="range" id = "speed-slider" min = "10" max= "200" step ="50" value ="200">
+    <button id ="reset-btn"> Reset</button>
+</div>
+
+<div id = "visualiser"></div>
+
+<script src= "main.js"></script>
+<script src="stack.js"></script>
+<script src ="queue.js"></script>
+<script src ="sorting.js"></script>
+</body>
+</html>
